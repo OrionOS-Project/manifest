@@ -20,6 +20,7 @@
   <remove-project name="LineageOS/android_kernel_configs" />
   <remove-project name="LineageOS/android_packages_apps_Settings" />
   <remove-project name="LineageOS/android_packages_modules_Connectivity" />
+  <remove-project name="LineageOS/android_packages_overlays_Lineage" />
   <remove-project name="LineageOS/android_system_bpf" />
   <remove-project name="LineageOS/android_system_core" />
   <remove-project name="LineageOS/android_system_fs_fs_mgr" />
