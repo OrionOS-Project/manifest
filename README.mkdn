@@ -35,6 +35,10 @@ ORION_MAINTAINER := Unknown
 # Enable/Disable GApps
 ORION_GAPPS := true/false
 
+# Optional GApps Variants (when ORION_GAPPS := true, default is full)
+TARGET_USES_MINI_GAPPS := true/false
+TARGET_USES_PICO_GAPPS := true/false
+
 # Enable/Disable Blur
 TARGET_ENABLE_BLUR := true/false
 
