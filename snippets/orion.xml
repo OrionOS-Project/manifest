@@ -21,6 +21,7 @@
   <remove-project name="LineageOS/android_kernel_configs" />
   <remove-project name="LineageOS/android_packages_apps_Settings" />
   <remove-project name="LineageOS/android_packages_apps_SetupWizard" />
+  <remove-project name="LineageOS/android_packages_apps_Updater" />
   <remove-project name="LineageOS/android_packages_modules_Connectivity" />
   <remove-project name="LineageOS/android_packages_overlays_Lineage" />
   <remove-project name="LineageOS/android_system_bpf" />
@@ -52,6 +53,7 @@
   <!-- Packages -->
   <project path="packages/apps/Settings" name="packages_apps_Settings" groups="pdk-fs,pdk-cw-tvc,sysui-studio" remote="orion" />
   <project path="packages/apps/SetupWizard" name="packages_apps_SetupWizard" remote="orion" />
+  <project path="packages/apps/Updater" name="packages_apps_Updater" remote="orion" />
 
   <!-- Modules -->
   <project path="packages/modules/Connectivity" name="packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="orion" />
