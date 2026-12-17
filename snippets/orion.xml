@@ -44,7 +44,7 @@
 
   <!-- Frameworks -->
   <project path="frameworks/av" name="frameworks_av" groups="pdk,sysui-studio" remote="orion" />
-  <project path="frameworks/base" name="frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="orion" />
+  <project path="frameworks/base" name="android_frameworks_base" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="orion" />
 
   <!-- Kernel Configs -->
   <project path="kernel/configs" name="kernel_configs" groups="vts,pdk" remote="orion" />
